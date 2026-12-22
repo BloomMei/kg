@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Корзина — ZhenYao</title>
+  <meta name="description" content="Корзина магазина ZhenYao: проверьте список и отправьте заказ менеджеру в WhatsApp.">
+  <meta name="theme-color" content="#7d1128">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Корзина — ZhenYao">
+  <meta property="og:description" content="Корзина магазина ZhenYao: проверьте список и отправьте заказ менеджеру в WhatsApp.">
+  <meta property="og:url" content="https://bloommei.github.io/kg/zhenyao/cart.html">
+  <meta property="og:image" content="https://bloommei.github.io/kg/zhenyao/img/og.jpg">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/touch-icon.png">
+  <link rel="preload" href="fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="data/settings.js"></script>
+  <script defer src="data/products.js"></script>
+  <script defer src="js/shop.js"></script>
+  <script defer src="js/cart.js"></script>
+</head>
+<body class="cart">
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="img/pagoda.webp" alt="" width="36" height="42">ZhenYao</a>
+    <nav aria-label="Разделы">
+      <a href="catalog.html">Каталог</a>
+      <a href="index.html#how">Как заказать</a>
+      <a href="index.html#contacts">Контакты</a>
+    </nav>
+    <form class="search" role="search" action="catalog.html">
+      <i data-icon="search"></i>
+      <input type="search" name="q" id="q" placeholder="Найти товар" aria-label="Поиск по товарам" autocomplete="off">
+      <button type="button" class="wipe" aria-label="Очистить поиск" hidden><i data-icon="close"></i></button>
+    </form>
+    <div class="quick">
+      <a href="catalog.html#favorites" aria-label="Избранное"><i data-icon="heart"></i><span class="badge" data-badge="favs" hidden></span></a>
+      <a href="cart.html" aria-label="Корзина" aria-current="page"><i data-icon="bag"></i><span class="badge" data-badge="cart" hidden></span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="order" id="full" hidden>
+    <section>
+      <div class="head" style="margin:0"><h1 style="font-size:clamp(29px,3.4vw,42px)">Корзина</h1><button type="button" class="link" id="clear">Очистить</button></div>
+      <ul class="lines" id="lines"></ul>
+      <p style="margin-top:18px"><a href="catalog.html">Добавить ещё товары</a></p>
+    </section>
+    <form class="form" id="order">
+      <h2>Оформление</h2>
+      <p class="sum"><span id="count"></span><b id="total"></b></p>
+      <small id="unpriced" hidden></small>
+      <label>Имя<input type="text" id="name" autocomplete="name"></label>
+      <label>Город и адрес<input type="text" id="place" autocomplete="street-address"></label>
+      <label>Комментарий<textarea id="comment" rows="2"></textarea></label>
+      <fieldset id="managers"><legend>Кому отправить</legend></fieldset>
+      <a class="btn wa" id="send" target="_blank" rel="noopener">Отправить заказ в WhatsApp</a>
+      <button type="button" class="btn quiet small" id="copy">Скопировать текст заказа</button>
+      <details><summary>Посмотреть сообщение</summary><p class="bubble" id="preview"></p></details>
+    </form>
+  </div>
+  <div id="empty" style="padding-block:48px 90px" hidden>
+    <div class="none">
+      <h1 style="font-size:clamp(29px,3.4vw,42px)">Корзина пуста</h1>
+      <p>Добавьте товары из каталога, и здесь появятся список, сумма и готовое сообщение для менеджера.</p>
+      <a class="btn" href="catalog.html">Открыть каталог</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>ZhenYao</b><br>Онлайн-магазин китайской продукции<br>Бишкек</div>
+    <p>Информация на сайте не является медицинской рекомендацией. Перед применением любого средства посоветуйтесь с врачом и прочитайте состав и инструкцию на упаковке.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Быстрые ссылки">
+  <a href="index.html"><i data-icon="home"></i>Главная</a>
+  <a href="catalog.html#all" data-tab="catalog"><i data-icon="drawers"></i>Каталог</a>
+  <a href="catalog.html#favorites" data-tab="favs"><i data-icon="heart"></i>Избранное<span class="badge" data-badge="favs" hidden></span></a>
+  <a href="cart.html" aria-current="page"><i data-icon="bag"></i>Корзина<span class="badge" data-badge="cart" hidden></span></a>
+</nav>
+</body>
+</html>

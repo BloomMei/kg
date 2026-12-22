@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ZhenYao — китайские чаи, бальзамы и травяные средства в Бишкеке</title>
+  <meta name="description" content="Онлайн-магазин китайской продукции в Бишкеке: чаи, бальзамы, витамины и травяные средства. Заказ через WhatsApp.">
+  <meta name="theme-color" content="#7d1128">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="ZhenYao — китайские чаи, бальзамы и травяные средства в Бишкеке">
+  <meta property="og:description" content="Онлайн-магазин китайской продукции в Бишкеке: чаи, бальзамы, витамины и травяные средства. Заказ через WhatsApp.">
+  <meta property="og:url" content="https://bloommei.github.io/kg/zhenyao/">
+  <meta property="og:image" content="https://bloommei.github.io/kg/zhenyao/img/og.jpg">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/touch-icon.png">
+  <link rel="preload" href="fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Store","name":"ZhenYao","description":"Онлайн-магазин китайской продукции","url":"https://bloommei.github.io/kg/zhenyao/","image":"https://bloommei.github.io/kg/zhenyao/img/og.jpg","telephone":["+996508677088","+996779889367"],"address":{"@type":"PostalAddress","addressLocality":"Бишкек","addressCountry":"KG"}}
+  </script>
+  <script defer src="data/settings.js"></script>
+  <script defer src="data/products.js"></script>
+  <script defer src="js/shop.js"></script>
+  <script defer src="js/home.js"></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="img/pagoda.webp" alt="" width="36" height="42">ZhenYao</a>
+    <nav aria-label="Разделы">
+      <a href="catalog.html">Каталог</a>
+      <a href="index.html#how">Как заказать</a>
+      <a href="index.html#contacts">Контакты</a>
+    </nav>
+    <form class="search" role="search" action="catalog.html">
+      <i data-icon="search"></i>
+      <input type="search" name="q" id="q" placeholder="Найти товар" aria-label="Поиск по товарам" autocomplete="off">
+      <button type="button" class="wipe" aria-label="Очистить поиск" hidden><i data-icon="close"></i></button>
+    </form>
+    <div class="quick">
+      <a href="catalog.html#favorites" aria-label="Избранное"><i data-icon="heart"></i><span class="badge" data-badge="favs" hidden></span></a>
+      <a href="cart.html" aria-label="Корзина"><i data-icon="bag"></i><span class="badge" data-badge="cart" hidden></span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <img class="branch" src="img/branch-top.webp" alt="" width="631" height="417">
+    <div class="wrap">
+      <div class="pitch">
+        <h1>Китайские чаи, бальзамы и травяные средства</h1>
+        <p>Выдвиньте нужный ящичек или найдите товар по названию. Заказ принимаем в WhatsApp, мы в Бишкеке.</p>
+        <div class="row">
+          <a class="btn" href="catalog.html">Открыть каталог</a>
+          <a class="btn quiet" href="#contacts">Спросить менеджера</a>
+        </div>
+      </div>
+      <nav class="cabinet" aria-label="Категории товаров">
+        <img class="butterfly" src="img/butterfly.webp" alt="" width="269" height="286">
+        <ul id="drawers"></ul>
+      </nav>
+    </div>
+    <img class="bloom" src="img/branch-low.webp" alt="" width="747" height="516">
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="head"><h2>Для дома и на каждый день</h2><a class="link" href="catalog.html">Весь каталог</a></div>
+      <ul class="grid" id="picks"></ul>
+    </div>
+  </section>
+
+  <section class="band" id="seen" style="padding-top:0" hidden>
+    <div class="wrap">
+      <div class="head"><h2>Вы недавно смотрели</h2></div>
+      <ul class="grid" id="seen-list"></ul>
+    </div>
+  </section>
+
+  <section class="how band" id="how">
+    <div class="wrap">
+      <div>
+        <h2>Как заказать</h2>
+        <ol>
+          <li><b>Соберите корзину</b><span>Добавьте товары и нужное количество. Корзина сохранится, даже если закрыть сайт.</span></li>
+          <li><b>Отправьте заказ в WhatsApp</b><span>Сайт сам составит сообщение со списком и суммой. Останется нажать «Отправить».</span></li>
+          <li><b>Менеджер подтвердит</b><span>Фарида или Амир ответят, проверят наличие и договорятся с вами о получении и оплате.</span></li>
+        </ol>
+      </div>
+      <figure class="chat" style="margin:0">
+        <div class="who"><img src="img/pagoda.webp" alt="">ZhenYao, Фарида</div>
+        <p class="bubble" id="sample">Здравствуйте! Хочу заказать:
+
+1. Мазь «Белый Тигр», 2 шт. — 400 сом
+2. Анисовые таблетки от кашля, 1 шт. — 300 сом
+
+Итого: 700 сом
+Имя: Айгуль
+Город и адрес: Бишкек</p>
+        <small>Пример сообщения, которое составит сайт</small>
+      </figure>
+    </div>
+  </section>
+
+  <section class="contacts band" id="contacts">
+    <div class="wrap">
+      <div>
+        <h2>Напишите или позвоните</h2>
+        <div class="people">
+          <div><b>Фарида</b><a href="tel:+996508677088">+996 508 677 088</a><a class="btn wa" href="https://wa.me/996508677088" target="_blank" rel="noopener">Написать в WhatsApp</a></div>
+          <div><b>Амир</b><a href="tel:+996779889367">+996 779 889 367</a><a class="btn wa" href="https://wa.me/996779889367" target="_blank" rel="noopener">Написать в WhatsApp</a></div>
+        </div>
+      </div>
+      <img class="lantern" src="img/lantern.webp" alt="" width="408" height="487" loading="lazy">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>ZhenYao</b><br>Онлайн-магазин китайской продукции<br>Бишкек</div>
+    <p>Информация на сайте не является медицинской рекомендацией. Перед применением любого средства посоветуйтесь с врачом и прочитайте состав и инструкцию на упаковке.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Быстрые ссылки">
+  <a href="index.html" aria-current="page"><i data-icon="home"></i>Главная</a>
+  <a href="catalog.html#all" data-tab="catalog"><i data-icon="drawers"></i>Каталог</a>
+  <a href="catalog.html#favorites" data-tab="favs"><i data-icon="heart"></i>Избранное<span class="badge" data-badge="favs" hidden></span></a>
+  <a href="cart.html"><i data-icon="bag"></i>Корзина<span class="badge" data-badge="cart" hidden></span></a>
+</nav>
+</body>
+</html>
