@@ -1,129 +1,141 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Главная страница</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: url("fon.jpg") no-repeat center center/cover;
-      color: #333;
-    }
-    header {
-      background: rgba(255, 192, 203, 0.8); /* мягкий розово-персиковый */
-      padding: 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-    }
-    main {
-      padding: 20px;
-      background: rgba(255, 228, 225, 0.9); /* светлый розовый */
-      max-width: 800px;
-      margin: 40px auto;
-      border-radius: 12px;
-    }
-    a.btn {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 12px 24px;
-      background: #ff99aa;
-      color: white;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    a.btn:hover {
-      background: #ff778c;
-    }
-    footer {
-      text-align: center;
-      padding: 20px;
-      background: rgba(255, 192, 203, 0.8);
-      position: relative;
-      bottom: 0;
-      width: 100%;
-    }
-    .social-links a {
-      margin: 0 10px;
-      text-decoration: none;
-      color: #333;
-      font-size: 18px;
-    }
-
-    .social-links {
-  text-align: center;
-  padding: 20px;
-  background: transparent;
-}
-
-.social-links a {
-  margin: 0 12px;
-  font-size: 34px;
-  color: #f8a5a5; /* нежно-розовый */
-  transition: 0.3s;
-}
-
-.social-links a:hover {
-  color: #ff6f91; /* более насыщенный розовый */
-}
-
- </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Маски и кремы для лица — магазин косметики, Бишкек</title>
+  <meta name="claude:search" content="Интернет-магазин масок и кремов для лица: каталог с поиском и фильтрами, выбор по ингредиенту, корзина и заказ через WhatsApp, таймер для маски. Персиковая иллюстрация с цветами, фонарём и бабочкой.">
+  <meta name="description" content="Маски и кремы для лица с коллагеном, икрой, алоэ, гранатом и другими компонентами. Заказ через WhatsApp.">
+  <meta property="og:title" content="Маски и кремы для лица">
+  <meta property="og:description" content="Каталог с ценами, заказ через WhatsApp">
+  <meta property="og:image" content="https://bloommei.github.io/kg/share.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Магазин косметики</h1>
-  </header>
+<a class="skip" href="#catalog">Перейти к каталогу</a>
 
-  <main>
-    <h2>Добро пожаловать!</h2>
-    <p>Мы предлагаем натуральную и органическую косметику для ухода за лицом и телом.</p>
-    <p>Нежные формулы, проверенные ингредиенты и забота о вашей красоте каждый день 🌸</p>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" data-shop="name">Магазин косметики</a>
+    <nav aria-label="Разделы">
+      <a href="#catalog">Каталог</a>
+      <a href="#how">Как пользоваться</a>
+      <a href="#contacts">Доставка и контакты</a>
+    </nav>
+    <button class="cart-btn" type="button" data-open-cart>Корзина <span id="count">0</span></button>
+  </div>
+</header>
 
-    <a href="catalog.html" class="btn">Перейти в каталог</a>
-
-     <section>
-    <h2>О нас</h2>
-    <p>Здесь будет информация о компании, миссии и преимуществах.</p>
-    <a href="https://wa.me/996500000000" class="btn">Связаться с нами</a>
-  </section>
-
-  <section id="contacts">
-    <h2>Контакты</h2>
-    <p>📍 Адрес: г. Бишкек, ул. Примерная 10</p>
-    <p>📞 Телефон: +996 500 000 000</p>
-    <p>✉️ Email: info@example.com</p>
-    <a href="https://wa.me/996500000000" class="btn" target="_blank">Написать в WhatsApp</a>
-  </section>
-  </main>
-
-  <footer>
-    <p>📞 Контакты: +996501168726</p>
-    <div class="social-links">
-      <a href="https://wa.me/996501168726" target="_blank">WhatsApp</a> |
-      <a href="https://t.me/yourtelegram" target="_blank">Telegram</a> |
-      <a href="https://instagram.com/yourinstagram" target="_blank">Instagram</a>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>Маски и&nbsp;кремы для&nbsp;лица</h1>
+        <p>С икрой, розой, гранатом, женьшенем. Выберите средство и отправьте заказ в&nbsp;WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#catalog">Смотреть каталог</a>
+          <a class="btn quiet" data-wa="Здравствуйте! Помогите, пожалуйста, подобрать средство для лица.">Спросить в WhatsApp</a>
+        </div>
+      </div>
     </div>
-  </footer>
+  </section>
 
-  <!-- Социальные ссылки -->
-<div class="social-links">
-  <a href="https://wa.me/996501168726" target="_blank" title="WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-  </a>
-  <a href="https://t.me/yourtelegram" target="_blank" title="Telegram">
-    <i class="fab fa-telegram"></i>
-  </a>
-  <a href="https://instagram.com/yourinstagram" target="_blank" title="Instagram">
-    <i class="fab fa-instagram"></i>
-  </a>
-</div>
+  <section class="index" aria-labelledby="index-h">
+    <div class="wrap">
+      <h2 id="index-h">Выберите по ингредиенту</h2>
+      <p>Нажмите на компонент, и каталог покажет все средства, где он есть в составе.</p>
+      <ul id="ingredients"></ul>
+    </div>
+  </section>
 
-<!-- Подключаем Font Awesome -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <section class="catalog" id="catalog" aria-labelledby="cat-h">
+    <div class="wrap">
+      <h2 id="cat-h">Каталог</h2>
+      <div class="tools">
+        <label><span class="skip">Поиск</span><input id="q" type="search" placeholder="Название, ингредиент или эффект" autocomplete="off"></label>
+        <label><span class="skip">Тип средства</span><select id="kind"><option value="">Маски и кремы</option><option value="mask">Только маски</option><option value="cream">Только кремы</option></select></label>
+        <label><span class="skip">Сортировка</span><select id="sort"><option value="">По порядку</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option></select></label>
+      </div>
+      <div class="chips" id="needs" role="group" aria-label="Для чего"></div>
+      <div class="found"><span id="found" role="status"></span><button class="link" id="reset" type="button" hidden>Сбросить фильтры</button></div>
+      <ul class="grid" id="grid"></ul>
+    </div>
+  </section>
 
+  <section class="how" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div>
+        <h2 id="how-h">Как пользоваться двухэтапной маской</h2>
+        <ol>
+          <li><div><b>Очистите кожу</b>Лицо и шея должны быть чистыми.</div></li>
+          <li><div><b>Нанесите маску на 15 минут</b>«Маску с плацентой» и «Маску с эссенцией змеи» держите 20 минут.</div></li>
+          <li><div><b>Снимите маску</b>Если это указано в карточке товара, умойтесь водой.</div></li>
+          <li><div><b>Нанесите церамиды с биозолотом</b>Это второй пакетик в упаковке. Распределите тонким слоем и дайте впитаться.</div></li>
+        </ol>
+      </div>
+      <div class="timer">
+        <h3>Таймер для маски</h3>
+        <output id="time" aria-live="off">15:00</output>
+        <div class="chips" role="group" aria-label="Время">
+          <button class="chip" type="button" data-min="15" aria-pressed="true">15 минут</button>
+          <button class="chip" type="button" data-min="20" aria-pressed="false">20 минут</button>
+        </div>
+        <button class="btn" id="go" type="button">Запустить</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="info" id="contacts">
+    <div class="wrap">
+      <div>
+        <h2>Доставка</h2>
+        <dl>
+          <div><dt>Товар на складе</dt><dd>1 день</dd></div>
+          <div><dt>Под заказ из Китая</dt><dd>15–45 дней</dd></div>
+          <div><dt>Как заказать</dt><dd>Соберите корзину и отправьте её в WhatsApp. Наличие, оплату и доставку подтвердим в переписке.</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2>Контакты</h2>
+        <dl id="contact-list"></dl>
+        <a class="btn" data-wa="Здравствуйте! У меня вопрос по косметике.">Написать в WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span data-shop="name">Магазин косметики</span><span>Средства только для наружного применения</span></div>
+</footer>
+
+<dialog id="product" aria-label="Товар"></dialog>
+
+<dialog id="cart" aria-labelledby="cart-h">
+  <button class="x" type="button" data-close aria-label="Закрыть">×</button>
+  <div class="cart">
+    <div class="scroll">
+      <h2 id="cart-h">Корзина</h2>
+      <div id="rows"></div>
+      <form class="form" id="order">
+        <label>Имя<input id="o-name" autocomplete="name"></label>
+        <label>Город и адрес доставки<input id="o-address" autocomplete="street-address"></label>
+        <label>Комментарий<textarea id="o-note" rows="2"></textarea></label>
+      </form>
+    </div>
+    <div class="pay" id="pay">
+      <div class="sum"><span>Итого</span><span class="price" id="sum"></span></div>
+      <a class="btn" id="send" target="_blank" rel="noopener">Отправить заказ в WhatsApp</a>
+      <p>Откроется WhatsApp с готовым текстом заказа. Останется нажать «Отправить».</p>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" popover="manual"></div>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
